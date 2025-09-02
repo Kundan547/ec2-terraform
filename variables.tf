@@ -5,7 +5,7 @@ variable "aws_region" {
 
 variable "ami_sid" {
   description = "The Amazon Machine Image (AMI) ID for the instance"
-  default     = "ami-00ca32bbc84273381" # Update with the appropriate AMI ID
+  default     = "ami-12345678" # Update with the appropriate AMI ID
 }
 
 variable "instance_type" {
